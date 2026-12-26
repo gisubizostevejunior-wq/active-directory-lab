@@ -15,7 +15,7 @@ The server and clients use an isolated internal network.
 - **Organizational units** for Lecturers, Registrars and Students
 - **13 user accounts**, organised into one security group per department
 - **A disabled account template** for creating new student accounts
-- **Password policy:** 12-character minimum, complexity enabled, last 5 passwords remembered
+- **Password policy:** 12-character minimum, complexity enabled, last 5 passwords remembered,- **Password expiry:** 1 day, as required by the project (too short for real-world use)
 - **Account lockout:** 15 minutes after 3 failed logon attempts
 
 ## Screenshots
